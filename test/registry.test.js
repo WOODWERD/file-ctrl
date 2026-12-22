@@ -101,10 +101,10 @@ test('FC-A32 every seed drawer has its own Icon Ctrl icon', () => {
 });
 
 test('FC-A33 old Tabler registries move to Icon Ctrl', () => {
-  const old = 'id,name,contents,icon,icon_source,custom_svg,icon_weak,version,status,updated\n03,Solder,Flux,droplet,tabler,,true,v4,built,2026-10-30\n11,Parts,Bins,anchor,tabler,,false,v4,built,2026-10-30\n';
+  const old = 'id,name,contents,icon,icon_source,custom_svg,icon_weak,version,status,updated\n03,Solder,Flux,droplet,tabler,,true,v4,built,2026-10-30\n11,Parts,Bins,sailboat,tabler,,false,v4,built,2026-10-30\n';
   const [a, b] = readRegistry(old, 'old.csv');
   assert.deepEqual([a.icon, a.icon_source, a.icon_weak], ['soldering-iron', 'iconctrl', false]);
-  assert.equal(b.icon, 'anchor');
+  assert.equal(b.icon, 'sailboat');
   const k = checks(fonts, std, b, [b], UNITS);
   assert.ok(blocked(k) && k.some((c) => c.id === 'FC-K10' && c.text.includes('old icon set')));
   const j = readRegistry(JSON.stringify([{ id: '08', name: 'Connectors', icon: 'plug-connected', icon_source: 'tabler' }]), 'r.json');
