@@ -2,6 +2,9 @@
 
 What changed in each version of [File Ctrl](https://woodwerd.github.io/file-ctrl/), newest first. Versions are x-numbers while File Ctrl is a public beta.
 
+## x0.0.19 · 2026-12-21
+- Icon Ctrl's Print set moves to x0.0.11: 237 icons. New is a Photo and video group for a camera drawer, with a camera, lenses, a drone, tripods and heads, gimbals, lights and microphones among them. Also new is a Radio group for two-way and amateur radio, with handheld, mobile and base radios, antennas, coax cable, a power supply and a Morse key. Every icon your drawers already use is unchanged.
+
 ## x0.0.18 · 2026-11-18
 - An icon can now go on more than one drawer. The picker shows where it's already used, such as Also on 07, and the proof adds a note, Icon also on 07 Boards, instead of holding the save.
 - Names still can't repeat.
