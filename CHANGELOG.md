@@ -2,6 +2,9 @@
 
 What changed in each version of [File Ctrl](https://woodwerd.github.io/file-ctrl/), newest first. Versions are x-numbers while File Ctrl is a public beta.
 
+## x0.0.21 · 2026-12-27
+- The All WOODWERD tools menu now sorts the tools by what you want to do: track, label, print, review, control or plan. It's in larger type, and it adds Trace Ctrl, Grid Ctrl, WOODWERD Loop, Redline Ctrl and the Support-free library.
+
 ## x0.0.20 · 2026-12-21
 - Icon Ctrl's Print set moves to x0.0.12: 264 icons. New is a Hardware group for a fastener drawer, with bolts, nuts, washers, nails, staples, rivets, wall anchors, pins, springs, cable ties and hose clamps. The screw, nut and hardware icons move into it from Consumables. Screws, Machine screw and Self-drilling screw are redrawn with the head square to the shank. No key changed, so saved drawers keep their icons.
 
