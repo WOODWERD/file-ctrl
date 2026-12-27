@@ -6,7 +6,7 @@ Make drawer-front labels for file cabinets, starting with BISLEY. Enter a drawer
 
 Everything runs in your browser. It makes no network requests after it loads unless you connect your own private GitHub repo, and then only to that repo, to sync the registry as `file-ctrl.json`. See the guide's Storing it on GitHub section, and [Set up GitHub](https://woodwerd.github.io/github.html).
 
-Live at https://woodwerd.github.io/file-ctrl/ once published. To run it locally:
+**[Open File Ctrl](https://woodwerd.github.io/file-ctrl/)** · [User guide](https://woodwerd.github.io/file-ctrl/guide.html). To run it locally:
 
 ```bash
 python3 -m http.server 8141 --directory site
