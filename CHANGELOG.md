@@ -2,6 +2,9 @@
 
 What changed in each version of [File Ctrl](https://woodwerd.github.io/file-ctrl/), newest first. Versions are x-numbers while File Ctrl is a public beta.
 
+## x0.0.28 · 2026-12-29
+- 21 new icons from Icon Ctrl's Print set x0.0.13, 285 in all: hand tools, a paint brush, paint roller, hawk, notched trowel, putty knife, corner clamp, water pump pliers, hand riveter, drill jig, hinge, knock-down connector, shims, vacuum nozzle, paint spray gun and propane torch, plus a new Automotive group with jumper cables, a car battery charger, a trailer hitch, a ratchet strap and a trim removal tool. No key changed and no icon was redrawn, so the icons already on your drawers stay as they are.
+
 ## x0.0.27 · 2026-12-29
 - The All WOODWERD tools menu lists Know 3D Printing under Know it, in place of the Support-free library.
 
